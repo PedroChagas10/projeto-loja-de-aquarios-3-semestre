@@ -1,0 +1,63 @@
+:root {
+    --primary: #004684;
+    --secondary: #00bcd4;
+    --white: #ffffff;
+    --bg-light: #f0f4f8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body { background-color: var(--bg-light); color: var(--primary); }
+
+/* Navbar */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 8%; background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); }
+.logo span { color: var(--secondary); }
+.nav-links a { text-decoration: none; color: var(--primary); font-weight: 600; }
+
+/* Hero */
+.hero-catalogo {
+    background: var(--primary); color: white; text-align: center;
+    padding: 60px 20px; clip-path: ellipse(150% 100% at 50% 0%);
+}
+
+/* Grid de Produtos */
+.container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+
+.peixes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* Card do Peixe */
+.peixe-card {
+    background: var(--white); border-radius: 20px; overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: 0.3s ease;
+    display: flex; flex-direction: column;
+}
+
+.peixe-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+
+/* Imagem Real */
+.peixe-img {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-bottom: 4px solid var(--secondary);
+}
+
+.peixe-info { padding: 20px; text-align: center; flex-grow: 1; }
+.peixe-info h3 { font-size: 1.2rem; margin-bottom: 10px; color: var(--primary); }
+.peixe-info .preco { font-weight: 700; color: var(--secondary); font-size: 1.3rem; margin-bottom: 20px; }
+
+.btn-comprar {
+    display: block; background: var(--primary); color: white;
+    text-decoration: none; padding: 12px; border-radius: 50px;
+    font-weight: 600; transition: 0.3s;
+}
+
+.btn-comprar:hover { background: var(--secondary); }

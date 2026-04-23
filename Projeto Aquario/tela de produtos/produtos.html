@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | Vetro Vidro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #004684;    /* Azul Cobalto */
+            --secondary: #00bcd4;  /* Ciano */
+            --bg: #f4f9ff;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--bg); color: #333; }
+
+        /* Navbar */
+        .navbar { 
+            padding: 20px 0; background: white; border-bottom: 1px solid rgba(0, 70, 132, 0.1); 
+            position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .navbar .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--secondary); }
+        .nav-links { display: flex; list-style: none; gap: 25px; }
+        .nav-links a { text-decoration: none; color: var(--primary); font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover { color: var(--secondary); }
+
+        /* Header e Filtros */
+        .page-header { padding: 50px 0 30px; text-align: center; }
+        .page-header h1 { color: var(--primary); margin-bottom: 20px; font-size: 2.2rem; }
+        .filters { display: flex; justify-content: center; gap: 10px; margin-bottom: 40px; flex-wrap: wrap; }
+        
+        .filter-btn { 
+            padding: 10px 22px; border-radius: 50px; border: 2px solid var(--primary);
+            background: white; color: var(--primary); cursor: pointer; font-weight: 600; transition: 0.3s;
+        }
+        .filter-btn.active, .filter-btn:hover { background: var(--primary); color: white; }
+
+        /* Grade de Produtos */
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+        
+        .product-card { 
+            background: white; border-radius: 20px; padding: 20px; text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.4s; border: 1px solid transparent;
+        }
+        .product-card:hover { transform: translateY(-5px); border-color: var(--secondary); }
+        .product-icon { font-size: 2.5rem; margin-bottom: 10px; display: block; }
+        .product-card h3 { font-size: 0.95rem; color: var(--primary); height: 40px; display: flex; align-items: center; justify-content: center; }
+        .price { color: var(--secondary); font-weight: 700; font-size: 1.1rem; display: block; margin: 10px 0; }
+        
+        .btn-buy { 
+            display: block; padding: 8px; background: var(--primary); color: white; 
+            text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 0.85rem; transition: 0.3s;
+        }
+        .btn-buy:hover { background: var(--secondary); }
+
+        footer { text-align: center; padding: 50px; color: #888; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Vetro<span>Vidro</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html" style="color: var(--secondary)">Produtos</a></li>
+                <li><a href="perfil.html">Perfil</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Nosso Catálogo</h1>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="peixes">Peixes</button>
+                <button class="filter-btn" data-filter="aquarios">Aquários</button>
+                <button class="filter-btn" data-filter="filtros">Filtros</button>
+                <button class="filter-btn" data-filter="luminarias">Luminárias</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="products-grid">
+            
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Acará Disco Blue</h3><span class="price">R$ 180,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Neon Cardinal</h3><span class="price">R$ 4,50</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Bandeira Marmorato</h3><span class="price">R$ 28,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Guppy Show</h3><span class="price">R$ 15,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Molinésia Negra</h3><span class="price">R$ 12,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Platy Rubi</h3><span class="price">R$ 9,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Espada Sangue</h3><span class="price">R$ 10,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Corydora Albina</h3><span class="price">R$ 18,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Cascudo Abacaxi</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Betta Crowntail</h3><span class="price">R$ 35,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Oscar Tigre</h3><span class="price">R$ 65,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Ramirezi Blue</h3><span class="price">R$ 42,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Tetra Mato Grosso</h3><span class="price">R$ 7,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Rodóstomo</h3><span class="price">R$ 8,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Colisa Lalia</h3><span class="price">R$ 25,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Tricogaster Leeri</h3><span class="price">R$ 32,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Peixe Beijador</h3><span class="price">R$ 40,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Barbo Sumatrano</h3><span class="price">R$ 11,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Paulistinha</h3><span class="price">R$ 3,50</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Dânio Gigante</h3><span class="price">R$ 14,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Kinguio Oranda</h3><span class="price">R$ 58,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Kinguio Telescópio</h3><span class="price">R$ 52,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Carpa Colorida</h3><span class="price">R$ 85,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Apistogramma</h3><span class="price">R$ 48,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Cruzeiro do Sul</h3><span class="price">R$ 19,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Labeo Bicolor</h3><span class="price">R$ 52,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Botia Palhaço</h3><span class="price">R$ 115,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Cobrinha Kuhli</h3><span class="price">R$ 17,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Papagaio Real</h3><span class="price">R$ 180,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Convict Ciclídeo</h3><span class="price">R$ 22,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Severo Green</h3><span class="price">R$ 72,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Jack Dempsey</h3><span class="price">R$ 105,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Labidochromis</h3><span class="price">R$ 38,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Auratus</h3><span class="price">R$ 32,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Frontosa Blue</h3><span class="price">R$ 240,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Arraia Motoro</h3><span class="price">R$ 820,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Aruanã Prata</h3><span class="price">R$ 440,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Baiacu Anão</h3><span class="price">R$ 60,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐠</span><h3>Killifish Blue</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card peixes"><span class="product-icon">🐟</span><h3>Peixe Arqueiro</h3><span class="price">R$ 125,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 10L</h3><span class="price">R$ 110,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 20L</h3><span class="price">R$ 190,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 30L</h3><span class="price">R$ 280,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 40L</h3><span class="price">R$ 350,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 50L</h3><span class="price">R$ 420,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 60L</h3><span class="price">R$ 490,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 70L</h3><span class="price">R$ 560,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 80L</h3><span class="price">R$ 630,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 90L</h3><span class="price">R$ 700,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 100L</h3><span class="price">R$ 780,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 120L</h3><span class="price">R$ 950,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 150L</h3><span class="price">R$ 1.100,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 180L</h3><span class="price">R$ 1.300,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 200L</h3><span class="price">R$ 1.500,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 250L</h3><span class="price">R$ 1.850,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 300L</h3><span class="price">R$ 2.200,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 350L</h3><span class="price">R$ 2.600,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 400L</h3><span class="price">R$ 3.000,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 450L</h3><span class="price">R$ 3.400,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">💎</span><h3>Extra Clear 500L</h3><span class="price">R$ 4.200,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🌊</span><h3>Curvo 10L</h3><span class="price">R$ 145,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🌊</span><h3>Curvo 20L</h3><span class="price">R$ 225,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🌊</span><h3>Curvo 30L</h3><span class="price">R$ 315,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🌊</span><h3>Curvo 40L</h3><span class="price">R$ 405,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🌊</span><h3>Curvo 50L</h3><span class="price">R$ 495,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🌊</span><h3>Curvo 60L</h3><span class="price">R$ 585,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🌊</span><h3>Curvo 70L</h3><span class="price">R$ 675,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🌊</span><h3>Curvo 80L</h3><span class="price">R$ 765,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🌊</span><h3>Curvo 90L</h3><span class="price">R$ 855,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🌊</span><h3>Curvo 100L</h3><span class="price">R$ 945,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🏖️</span><h3>Nano Reef 15L</h3><span class="price">R$ 320,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🏖️</span><h3>Nano Reef 25L</h3><span class="price">R$ 450,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🏖️</span><h3>Nano Reef 35L</h3><span class="price">R$ 580,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🏖️</span><h3>Nano Reef 45L</h3><span class="price">R$ 710,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🏖️</span><h3>Nano Reef 55L</h3><span class="price">R$ 840,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🧱</span><h3>Sump 30L</h3><span class="price">R$ 150,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🧱</span><h3>Sump 50L</h3><span class="price">R$ 250,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🧱</span><h3>Sump 80L</h3><span class="price">R$ 380,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">🧱</span><h3>Sump 100L</h3><span class="price">R$ 450,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card aquarios"><span class="product-icon">✨</span><h3>Beteira Premium</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+
+            <div class="product-card filtros"><span class="product-icon">⚙️</span><h3>Hang-on 100 L/H</h3><span class="price">R$ 65,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">⚙️</span><h3>Hang-on 200 L/H</h3><span class="price">R$ 95,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">⚙️</span><h3>Hang-on 300 L/H</h3><span class="price">R$ 125,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">⚙️</span><h3>Hang-on 400 L/H</h3><span class="price">R$ 155,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">⚙️</span><h3>Hang-on 500 L/H</h3><span class="price">R$ 185,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">⚙️</span><h3>Hang-on 600 L/H</h3><span class="price">R$ 215,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">⚙️</span><h3>Hang-on 800 L/H</h3><span class="price">R$ 275,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">📦</span><h3>Canister 600 L/H</h3><span class="price">R$ 450,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">📦</span><h3>Canister 800 L/H</h3><span class="price">R$ 550,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">📦</span><h3>Canister 1000 L/H</h3><span class="price">R$ 650,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">📦</span><h3>Canister 1200 L/H</h3><span class="price">R$ 750,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">📦</span><h3>Canister 1500 L/H</h3><span class="price">R$ 950,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">📦</span><h3>Canister 2000 L/H</h3><span class="price">R$ 1.250,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">📦</span><h3>Canister UV 1000</h3><span class="price">R$ 890,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">📦</span><h3>Canister UV 2000</h3><span class="price">R$ 1.450,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🌬️</span><h3>Esponja S</h3><span class="price">R$ 25,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🌬️</span><h3>Esponja M</h3><span class="price">R$ 35,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🌬️</span><h3>Esponja L</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🌪️</span><h3>Interno 200 L/H</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🌪️</span><h3>Interno 500 L/H</h3><span class="price">R$ 75,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🌪️</span><h3>Interno 1000 L/H</h3><span class="price">R$ 115,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🌪️</span><h3>Sump Lateral 10L</h3><span class="price">R$ 90,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🌪️</span><h3>Sump Lateral 20L</h3><span class="price">R$ 160,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🧬</span><h3>Skimmer 100L</h3><span class="price">R$ 320,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🧬</span><h3>Skimmer 300L</h3><span class="price">R$ 680,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🧬</span><h3>Skimmer 500L</h3><span class="price">R$ 1.100,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🧬</span><h3>Reator Mídia S</h3><span class="price">R$ 140,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🧬</span><h3>Reator Mídia M</h3><span class="price">R$ 220,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🦠</span><h3>Cerâmica 500g</h3><span class="price">R$ 35,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🦠</span><h3>Carvão Ativado</h3><span class="price">R$ 28,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🦠</span><h3>Perlon 100g</h3><span class="price">R$ 12,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🦠</span><h3>Siporax Mini</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🦠</span><h3>Matrix 250ml</h3><span class="price">R$ 85,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🔋</span><h3>Bomba Recalque 1k</h3><span class="price">R$ 120,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🔋</span><h3>Bomba Recalque 2k</h3><span class="price">R$ 190,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🔋</span><h3>Bomba Recalque 3k</h3><span class="price">R$ 280,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🔋</span><h3>Bomba Circulação</h3><span class="price">R$ 140,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🔋</span><h3>Oxigenador Portátil</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">🔋</span><h3>Compressor 2 Saídas</h3><span class="price">R$ 85,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card filtros"><span class="product-icon">⚡</span><h3>No-Break Aquário</h3><span class="price">R$ 1.200,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+
+            <div class="product-card luminarias"><span class="product-icon">💡</span><h3>LED Slim 20cm</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">💡</span><h3>LED Slim 30cm</h3><span class="price">R$ 65,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">💡</span><h3>LED Slim 40cm</h3><span class="price">R$ 85,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">💡</span><h3>LED Slim 50cm</h3><span class="price">R$ 105,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">💡</span><h3>LED Slim 60cm</h3><span class="price">R$ 125,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌈</span><h3>RGB WRGB 30cm</h3><span class="price">R$ 140,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌈</span><h3>RGB WRGB 45cm</h3><span class="price">R$ 195,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌈</span><h3>RGB WRGB 60cm</h3><span class="price">R$ 260,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌈</span><h3>RGB WRGB 90cm</h3><span class="price">R$ 380,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌈</span><h3>RGB WRGB 120cm</h3><span class="price">R$ 520,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">☀️</span><h3>Plantado Pro 10W</h3><span class="price">R$ 115,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">☀️</span><h3>Plantado Pro 20W</h3><span class="price">R$ 210,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">☀️</span><h3>Plantado Pro 30W</h3><span class="price">R$ 320,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">☀️</span><h3>Plantado Pro 50W</h3><span class="price">R$ 480,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">☀️</span><h3>Plantado Pro 100W</h3><span class="price">R$ 850,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌙</span><h3>Moonlight Blue</h3><span class="price">R$ 65,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌘</span><h3>Moonlight Duo</h3><span class="price">R$ 95,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌊</span><h3>Marine Blue 20W</h3><span class="price">R$ 290,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌊</span><h3>Marine Blue 50W</h3><span class="price">R$ 550,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌊</span><h3>Marine Blue 100W</h3><span class="price">R$ 980,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🔆</span><h3>Spot LED Nano</h3><span class="price">R$ 35,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🔆</span><h3>Spot LED Clip</h3><span class="price">R$ 55,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🔆</span><h3>Fita LED IP68</h3><span class="price">R$ 25,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🐚</span><h3>Luz Noturna Red</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">📟</span><h3>Controlador Wi-Fi</h3><span class="price">R$ 150,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">📟</span><h3>Dimmer Manual</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">📟</span><h3>Timer Digital</h3><span class="price">R$ 85,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌡️</span><h3>Termômetro Digital</h3><span class="price">R$ 25,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🌡️</span><h3>Termômetro LCD</h3><span class="price">R$ 15,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🔥</span><h3>Termostato 25W</h3><span class="price">R$ 45,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🔥</span><h3>Termostato 50W</h3><span class="price">R$ 65,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🔥</span><h3>Termostato 100W</h3><span class="price">R$ 85,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🔥</span><h3>Termostato 200W</h3><span class="price">R$ 115,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🔥</span><h3>Termostato 300W</h3><span class="price">R$ 145,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">❄️</span><h3>Cooler Individual</h3><span class="price">R$ 65,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">❄️</span><h3>Cooler Duplo</h3><span class="price">R$ 110,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">❄️</span><h3>Cooler Quádruplo</h3><span class="price">R$ 195,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">❄️</span><h3>Chiller 1/4 HP</h3><span class="price">R$ 2.800,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">❄️</span><h3>Chiller 1/2 HP</h3><span class="price">R$ 4.200,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+            <div class="product-card luminarias"><span class="product-icon">🧪</span><h3>Sensor pH WiFi</h3><span class="price">R$ 320,00</span><a href="pagamento.html" class="btn-buy">Comprar</a></div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Vetro Vidro - Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const products = document.querySelectorAll('.product-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Estilo dos botões
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                products.forEach(item => {
+                    if (filterValue === 'all' || item.classList.contains(filterValue)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

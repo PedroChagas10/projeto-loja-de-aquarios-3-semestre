@@ -1,0 +1,58 @@
+:root {
+    --primary: #004684;
+    --secondary: #00bcd4;
+    --white: #ffffff;
+    --bg-gray: #f8f9fa;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { background-color: var(--bg-gray); color: var(--primary); }
+
+/* Navbar */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 8%; background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); }
+.logo span { color: var(--secondary); }
+.nav-links { display: flex; list-style: none; gap: 25px; align-items: center; }
+.nav-links a { text-decoration: none; color: var(--primary); font-weight: 500; }
+.perfil-btn { background: var(--primary); color: white !important; padding: 8px 20px; border-radius: 50px; }
+
+/* Hero Salgada */
+.service-hero-salgada {
+    height: 40vh;
+    background: linear-gradient(rgba(0, 70, 132, 0.7), rgba(0, 70, 132, 0.7)), 
+                url('https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&q=80&w=1500');
+    background-size: cover; background-position: center;
+    display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+}
+
+/* Simulador Profissional */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.configurator {
+    background: white; padding: 40px; border-radius: 30px;
+    margin-top: -60px; box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+.config-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+.config-card { background: #fdfdfd; padding: 25px; border-radius: 20px; border: 1px solid #eee; }
+.config-card h3 { font-size: 1rem; color: var(--primary); margin-bottom: 20px; border-bottom: 2px solid var(--secondary); display: inline-block; padding-bottom: 5px; }
+
+.option-list { display: flex; flex-direction: column; gap: 12px; }
+.option-list label { display: flex; align-items: center; width: 100%; cursor: pointer; }
+
+/* Alinhamento dos Preços à Direita */
+.option-text { flex-grow: 1; margin-left: 10px; font-size: 0.9rem; color: #444; }
+.option-price { font-weight: 700; color: var(--secondary); margin-left: 10px; }
+
+input[type="radio"], input[type="checkbox"] { accent-color: var(--secondary); width: 18px; height: 18px; }
+
+.total-box { margin-top: 40px; text-align: center; border-top: 1px solid #eee; padding-top: 30px; }
+.total-box strong { font-size: 2.2rem; color: var(--secondary); }
+
+.btn-cta {
+    background: var(--primary); color: white; padding: 15px 40px;
+    border-radius: 50px; text-decoration: none; font-weight: 700; transition: 0.3s;
+    display: inline-block; margin-top: 20px;
+}
+.btn-cta:hover { background: var(--secondary); transform: translateY(-3px); }

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Água Salgada Sob Medida | Vetro Vivo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar">
+        <div class="logo">Vetro<span>Vivo</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Produtos</a></li>
+            <li><a href="orcamento.html" class="perfil-btn">Pedir Orçamento</a></li>
+        </ul>
+    </nav>
+
+    <header class="service-hero-salgada">
+        <div class="hero-text">
+            <h1>Ecossistemas de Água Salgada</h1>
+            <p>O luxo e a biodiversidade dos recifes de corais na sua sala.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="configurator">
+            <h2>Simulador de Projeto Marinho</h2>
+            <p class="subtitle">Selecione os componentes de alta tecnologia para seu recife particular.</p>
+
+            <div class="config-grid">
+                <div class="config-card">
+                    <h3>1. Aquário Extra Clear</h3>
+                    <div class="option-list">
+                        <label>
+                            <input type="radio" name="vidro-sal" checked> 
+                            <span class="option-text">Médio (250L)</span>
+                            <span class="option-price">R$ 2.500,00</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="vidro-sal"> 
+                            <span class="option-text">Grande (500L)</span>
+                            <span class="option-price">R$ 5.800,00</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="vidro-sal"> 
+                            <span class="option-text">Exhibition (1000L)</span>
+                            <span class="option-price">R$ 12.000,00</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="config-card">
+                    <h3>2. Skimmer e Sump</h3>
+                    <div class="option-list">
+                        <label>
+                            <input type="radio" name="filtro-sal" checked> 
+                            <span class="option-text">Kit Skimmer Pro</span>
+                            <span class="option-price">R$ 2.200,00</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="filtro-sal"> 
+                            <span class="option-text">Sump Full Automation</span>
+                            <span class="option-price">R$ 4.500,00</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="config-card">
+                    <h3>3. Hardscape e Sal</h3>
+                    <div class="option-list">
+                        <label>
+                            <input type="checkbox"> 
+                            <span class="option-text">Rochas de Recife</span>
+                            <span class="option-price">R$ 900,00</span>
+                        </label>
+                        <label>
+                            <input type="checkbox"> 
+                            <span class="option-text">Sal Sintético Premium</span>
+                            <span class="option-price">R$ 750,00</span>
+                        </label>
+                        <label>
+                            <input type="checkbox"> 
+                            <span class="option-text">Iluminação Blue/UV</span>
+                            <span class="option-price">R$ 2.400,00</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="total-box">
+                <p>Estimativa Inicial: <strong id="total-price-sal">R$ 4.700,00</strong></p>
+                <a href="orcamento.html?tipo=salgada" class="btn-cta">Agendar Consultoria Marinha</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script-salgada.js"></script>
+</body>
+</html>
